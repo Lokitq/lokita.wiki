@@ -1,0 +1,1 @@
+The Verditer Flycatcher is a species of bird in the Old World flycatcher family. It is found in South and Southeast Asia, and has a distinctive blue-green plumage. They typically inhabit open woodland and forest edges, and feed on insects which they catch in mid-air. They are known for their loud, musical call and are popular among bird watchers.
